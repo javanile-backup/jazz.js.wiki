@@ -1,5 +1,3 @@
-# Script showcase
-
 a collection of scripts for every king of situation
 
 ## Ultra-compact stack
