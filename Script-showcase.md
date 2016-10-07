@@ -3,6 +3,7 @@
 a collection of scripts for every king of situation
 
 ## Ultra-compact stack
+run sequentially a lot of process chained by next-callback parameters, use it for scripting user-interface testing
 ```javascript
 const jj = require('jazz.js');
 
